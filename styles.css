@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body */
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f5f0e8;
+  color: #2a2520;
+  line-height: 1.6;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  min-height: 70vh;
+}
+
+.hero-left {
+  width: 50%;
+  background: #ddd0b8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+}
+
+.hero-right {
+  width: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem;
+  text-align: center;
+}
+
+.label {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: #7a7060;
+  font-weight: 500;
+  margin-bottom: 1.5rem;
+}
+
+.hero-left p {
+  color: rgba(42, 37, 32, 0.8);
+  max-width: 380px;
+}
+
+.hero-right h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 4rem;
+  font-style: italic;
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.subtitle {
+  font-size: 0.8rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #7a7060;
+  margin-top: 1.5rem;
+}
+
+/* Content */
+.content {
+  max-width: 900px;
+  margin: auto;
+  padding: 5rem 1.5rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+}
+
+.section h2 {
+  font-size: 0.7rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.section p,
+.section li {
+  color: rgba(42, 37, 32, 0.7);
+  font-size: 0.95rem;
+}
+
+.section ul {
+  list-style: none;
+}
+
+.section li {
+  margin-bottom: 0.25rem;
+}
+
+.org {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.italic {
+  font-style: italic;
+}
+
+.meta {
+  font-size: 0.85rem;
+  color: #7a7060;
+}
+
+.full-width {
+  grid-column: 1 / -1;
+}
+
+/* Contact */
+.contact-item {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 2rem;
+  font-size: 0.75rem;
+  color: #7a7060;
+}
+
+/* Animation */
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: 0.6s ease;
+}
+
+.fade-in.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-left,
+  .hero-right {
+    width: 100%;
+    padding: 3rem 2rem;
+  }
+
+  .hero-right h1 {
+    font-size: 2.8rem;
+  }
+
+  .content {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
